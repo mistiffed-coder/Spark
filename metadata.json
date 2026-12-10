@@ -1,0 +1,6 @@
+{
+  "name": "Spark",
+  "description": "Spark social and shopping Android app foundation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

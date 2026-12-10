@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="spark_primary">#FF4B3FD1</color>
+    <color name="spark_secondary">#FFFFB020</color>
+    <color name="spark_icon_background">#FF4240C8</color>
+</resources>
